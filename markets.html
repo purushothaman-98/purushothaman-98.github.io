@@ -4,41 +4,47 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <title>Markets & Macro | Purushothaman Manivannan</title>
-  <meta name="description" content="An interactive notebook connecting Indian equities, gold, the U.S. dollar, and Federal Reserve interest rates."><link rel="canonical" href="https://purushothaman-98.github.io/markets.html"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta property="og:type" content="website"><meta property="og:site_name" content="Purushothaman Manivannan"><meta property="og:title" content="Markets &amp; Macro | Purushothaman Manivannan"><meta property="og:description" content="An interactive notebook connecting Indian equities, gold, the U.S. dollar, and Federal Reserve interest rates."><meta property="og:url" content="https://purushothaman-98.github.io/markets.html"><meta property="og:image" content="https://purushothaman-98.github.io/social-card.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Purushothaman Manivannan — computational materials science"><meta name="twitter:card" content="summary_large_image">
+  <meta name="description" content="An interactive notebook connecting Indian equities, gold, the rupee, the U.S. dollar and Federal Reserve interest rates, updated December 2026."><link rel="canonical" href="https://purushothaman-98.github.io/markets.html"><link rel="icon" href="favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="apple-touch-icon.png"><meta property="og:type" content="website"><meta property="og:site_name" content="Purushothaman Manivannan"><meta property="og:title" content="Markets &amp; Macro | Purushothaman Manivannan"><meta property="og:description" content="An interactive notebook connecting Indian equities, gold, the rupee, the U.S. dollar and Federal Reserve interest rates, updated December 2026."><meta property="og:url" content="https://purushothaman-98.github.io/markets.html"><meta property="og:image" content="https://purushothaman-98.github.io/social-card.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Purushothaman Manivannan — computational materials science"><meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="refinements.css">
+  <link rel="stylesheet" href="refinements.css"><link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;700&amp;display=swap" rel="stylesheet"><link rel="stylesheet" href="site-header.css">
   <link rel="stylesheet" href="markets.css">
   <link rel="stylesheet" href="notebook.css">
 </head>
 <body>
-  <header class="site-header"><div class="wrap nav-wrap"><a class="brand" href="index.html">P. Manivannan</a><button class="menu-button" aria-label="Open navigation" aria-expanded="false">☰</button><nav class="nav-links"><a href="index.html">Home</a><a href="research.html">Research</a><a href="publications.html">Publications</a><a class="active" href="trends.html">Writing</a><a href="contact.html">Contact</a></nav></div></header>
+  <header class="top"><div class="wrap-h"><a class="brand" href="index.html" aria-label="Purushothaman Manivannan, home"><span class="first">Purushothaman</span> <span class="last">Manivannan</span></a><nav class="nav" aria-label="Main"><a href="index.html">About</a><a href="research.html">Research</a><a href="materials.html">Materials</a><a href="publications.html">Publications</a><a href="trends.html" aria-current="page">Writing</a><a href="contact.html">Contact</a></nav></div></header>
   <section class="page-hero"><div class="wrap"><p class="eyebrow">India Markets Notebook</p><h1 class="page-title">Markets, macroeconomics, and valuation</h1><p>A personal notebook for following Indian market trends, economic conditions, long-term accumulation, and company valuation.</p></div></section>
   <main class="wrap">
     <section class="macro-snapshot reveal" aria-labelledby="macro-heading">
-      <div class="section-head"><div><p class="eyebrow">India snapshot</p><h2 id="macro-heading">Latest official context</h2></div><p class="snapshot-date">Available as of 13 July 2026</p></div>
-      <div class="macro-grid"><article><span>Real GDP growth</span><strong>7.4%</strong><p>FY 2025–26 estimate</p></article><article><span>CPI inflation</span><strong>3.93%</strong><p>May 2026; June release pending</p></article><article><span>RBI repo rate</span><strong>5.25%</strong><p>Maintained in June 2026</p></article></div>
+      <div class="section-head"><div><p class="eyebrow">India snapshot</p><h2 id="macro-heading">Latest official context</h2></div><p class="snapshot-date">As of 26 December 2026</p></div>
+      <div class="macro-grid"><article><span>Real GDP growth</span><strong>7.9%</strong><p>Jul–Sep 2026 (Q2 FY 2026–27), NSO</p></article><article><span>CPI inflation</span><strong>6.17%</strong><p>November 2026, provisional; above the RBI's 6% upper band</p></article><article><span>RBI repo rate</span><strong>6.00%</strong><p>Raised by 50 bp on 4 December 2026</p></article></div>
       <div class="official-links"><a href="https://www.mospi.gov.in/" target="_blank" rel="noopener">MoSPI / NSO ↗</a><a href="https://www.rbi.org.in/" target="_blank" rel="noopener">Reserve Bank of India ↗</a></div>
     </section>
     <section class="market-dashboard reveal" aria-labelledby="market-title">
+      <div class="section-head"><div><p class="eyebrow">Interactive charts</p><h2>Fifteen years of markets</h2></div><p class="snapshot-date">Data updated <span id="data-updated">—</span></p></div>
       <div class="market-tabs" role="tablist" aria-label="Select market series">
         <button class="market-tab active" data-market="nifty" role="tab" aria-selected="true">NIFTY 50</button>
-        <button class="market-tab" data-market="gold" role="tab" aria-selected="false">22K Gold · India</button>
+        <button class="market-tab" data-market="gold22" role="tab" aria-selected="false">22K Gold · India</button>
+        <button class="market-tab" data-market="gold" role="tab" aria-selected="false">Gold (USD)</button>
+        <button class="market-tab" data-market="usdinr" role="tab" aria-selected="false">USD/INR</button>
+        <button class="market-tab" data-market="dxy" role="tab" aria-selected="false">Dollar Index</button>
         <button class="market-tab" data-market="fed" role="tab" aria-selected="false">Fed rate</button>
-        <button class="market-tab" data-market="dxy" role="tab" aria-selected="false">U.S. Dollar Index</button>
       </div>
-      <div class="market-frame"><img id="market-image" src="nifty-trend.svg" alt="NIFTY 50 trend from 2011 to 2026"></div>
-      <div class="market-context"><p><strong id="market-title">NIFTY 50</strong></p><div id="market-value" class="market-value">24,207</div><p id="market-note">Indian large-cap equity benchmark.</p><p id="market-asof" class="market-asof">Latest observation: July 2026</p></div>
-      <a id="market-live-link" class="live-link" href="https://www.google.com/finance/quote/NIFTY_50:INDEXNSE" target="_blank" rel="noopener">Open live NIFTY on Google Finance ↗</a>
-      <p class="dashboard-disclaimer">These charts are deliberately simple 15-year trend snapshots, updated in July 2026. They are for education and observation—not live trading tools or investment advice.</p>
-      <div class="data-sources"><a href="https://finance.yahoo.com/quote/%5ENSEI/" target="_blank" rel="noopener">NIFTY source ↗</a><a href="https://finance.yahoo.com/quote/GC%3DF/" target="_blank" rel="noopener">Gold source ↗</a><a href="https://fred.stlouisfed.org/series/FEDFUNDS" target="_blank" rel="noopener">Fed rate source ↗</a><a href="https://finance.yahoo.com/quote/DX-Y.NYB/" target="_blank" rel="noopener">Dollar index source ↗</a></div>
-      <details id="fed-live" class="fed-live"><summary>Open interactive Federal Funds Rate chart</summary><div id="fed-widget" class="fed-widget"></div></details>
+      <div class="market-controls">
+        <div class="seg" id="range-switch" role="group" aria-label="Time range"><button type="button" data-range="12" aria-pressed="false">1Y</button><button type="button" data-range="36" aria-pressed="false">3Y</button><button type="button" data-range="60" aria-pressed="false">5Y</button><button type="button" data-range="120" aria-pressed="true">10Y</button><button type="button" data-range="0" aria-pressed="false">All</button></div>
+        <div class="seg" id="mode-switch" role="group" aria-label="Chart type"><button type="button" data-mode="level" aria-pressed="true">Level</button><button type="button" data-mode="drawdown" aria-pressed="false">Fall from peak</button></div>
+      </div>
+      <div class="market-frame"><div class="chart-wrap"><svg id="market-chart" class="market-chart" role="img"></svg><div id="market-tip" class="market-tip"></div></div></div>
+      <div class="market-context"><p><strong id="market-title">NIFTY 50</strong></p><div id="market-value" class="market-value">—</div><p id="market-note"></p><p id="market-asof" class="market-asof"></p></div>
+      <dl id="market-stats" class="market-stats"></dl>
+      <p class="dashboard-disclaimer">Month-end values, refreshed with <code>tools/update_markets.py</code>. For education and observation, not live trading or investment advice.</p>
+      <div class="data-sources"><a href="https://finance.yahoo.com/quote/%5ENSEI/" target="_blank" rel="noopener">NIFTY ↗</a><a href="https://finance.yahoo.com/quote/GC%3DF/" target="_blank" rel="noopener">Gold ↗</a><a href="https://finance.yahoo.com/quote/INR%3DX/" target="_blank" rel="noopener">USD/INR ↗</a><a href="https://finance.yahoo.com/quote/DX-Y.NYB/" target="_blank" rel="noopener">Dollar index ↗</a><a href="https://www.newyorkfed.org/markets/reference-rates/effr" target="_blank" rel="noopener">EFFR (New York Fed) ↗</a></div>
     </section>
     <section class="gold-calculator reveal">
       <h2>Indicative 22K shop-price calculator</h2>
-      <p>Adjust the international gold price, USD/INR, dealer premium, or making charge to see how a local per-gram estimate is built.</p>
+      <p>Adjust the international gold price, USD/INR, dealer premium, or making charge to see how a local per-gram estimate is built. <span id="calc-defaults"></span></p>
       <div class="calculator-grid">
         <label>Gold price (USD/oz)<input id="gold-usd" class="gold-input" type="number" value="4079.80" step="1"></label>
         <label>USD/INR<input id="usd-inr" class="gold-input" type="number" value="95.37" step="0.01"></label>
@@ -66,8 +72,8 @@
     </section>
   </main>
   <footer><div class="wrap"><span>© 2026 Purushothaman Manivannan</span><span>Personal educational notebook</span></div></footer>
-  <script src="https://s3.tradingview.com/tv.js"></script>
   <script src="script.js"></script>
+  <script src="markets-data.js"></script>
   <script src="markets.js"></script>
 </body>
 </html>

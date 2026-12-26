@@ -1,0 +1,11 @@
+/* Shared header for the essay pages, matching academic.css. */
+.top{background:#fff;border-bottom:1px solid #e6e9ee}
+.top .wrap-h{max-width:880px;margin:0 auto;padding:12px 22px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;font-family:"Lato","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif}
+.top .brand{color:#111418;font-size:18px;letter-spacing:.01em;text-decoration:none}
+.top .brand .first{font-weight:700}
+.top .brand .last{font-weight:300}
+.top .nav{display:flex;flex-wrap:wrap;gap:2px 18px}
+.top .nav a{color:#5d6570;font-size:15px;line-height:1.6;text-decoration:none}
+.top .nav a:hover{color:#1772d0}
+.top .nav a[aria-current="page"]{color:#1772d0;font-weight:700}
+@media (max-width:600px){.top .wrap-h{padding:12px 16px;gap:4px 12px}.top .nav{gap:2px 14px}.top .nav a{font-size:14.5px}}
