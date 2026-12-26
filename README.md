@@ -11,7 +11,8 @@ Personal academic website for Purushothaman Manivannan, a computational material
 - `index.html` — academic research portfolio
 - `trends.html` — separate writing page
 - `style.css` — portfolio styling
-- `penguin-explainer.png` — illustration used by the writing page
+- `penguin-explainer.webp`, `penguin-thumb.webp` — illustration used by the penguin note and writing page
+- `sitemap.xml`, `robots.txt`, `404.html` — search-engine files and not-found page
 
 ## Deployment
 

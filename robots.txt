@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://purushothaman-98.github.io/sitemap.xml
