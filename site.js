@@ -70,19 +70,19 @@
     const STEPS = {
       dft: {
         title: "Density functional theory",
-        text: "Kohn–Sham DFT gives the ground-state structure, charge density and band dispersion. Kohn–Sham eigenvalues are not true excitation energies, so semilocal functionals such as PBE underestimate the band gap.",
+        text: "DFT gives the ground state, but underestimates the band gap.",
         rows: [["Computes", "Ground state, Kohn–Sham bands"], ["Gap shown", "Kohn–Sham gap ≈ 1.7 eV"], ["Codes", "Quantum ESPRESSO, VASP"]],
         cb: 1.7, ex: 0,
       },
       gw: {
         title: "GW approximation",
-        text: "The GW self-energy, built from the screened Coulomb interaction W, gives quasiparticle energies: the cost of adding or removing an electron, as measured in photoemission. The gap opens from ≈ 1.7 to ≈ 2.5 eV.",
+        text: "GW adds electron–electron screening. The gap opens from ≈ 1.7 to ≈ 2.5 eV.",
         rows: [["Computes", "Quasiparticle energies"], ["Gap shown", "Quasiparticle gap ≈ 2.5 eV"], ["Codes", "Yambo"]],
         cb: 2.5, ex: 0,
       },
       bse: {
         title: "Bethe–Salpeter equation",
-        text: "The Bethe–Salpeter equation adds the screened electron–hole attraction. The lowest bright (A) exciton lies below the quasiparticle gap and sets the optical gap; the difference is the exciton binding energy.",
+        text: "BSE binds electron and hole into an exciton, just below the gap.",
         rows: [["Computes", "Excitons, optical absorption"], ["Gap shown", "Optical gap ≈ 1.9 eV"], ["Binding energy", "2.5 − 1.9 ≈ 0.6 eV"]],
         cb: 2.5, ex: 1,
       },

@@ -5,7 +5,7 @@
 <header class="top"><div class="wrap"><a class="brand" href="index.html" aria-label="Purushothaman Manivannan, home"><span class="first">Purushothaman</span> <span class="last">Manivannan</span></a><div class="nav-area"><nav class="nav" aria-label="Main"><a href="index.html">About</a><a href="research.html">Research</a><a href="materials.html" aria-current="page">Materials</a><a href="publications.html">Publications</a><a href="trends.html">Writing</a><a href="contact.html">Contact</a></nav><button class="theme-toggle" type="button" aria-label="Switch theme"><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></svg></button></div></div></header>
 <main><div class="wrap">
 <h1>Materials</h1>
-<p class="affil">What I have calculated, at which level of theory, and with which codes</p>
+<p class="affil">Systems I have calculated, and how</p>
 
 <h2>At a glance</h2>
 <div class="table-scroll"><table class="theory">
@@ -18,27 +18,29 @@
 
 <h2>Codes</h2>
 <div class="codes">
-<a class="code" href="https://www.quantum-espresso.org/"><img src="images/logos/qe.png" alt="" width="34" height="34" loading="lazy"><span><b>Quantum ESPRESSO</b><small>DFT ground state, spin–orbit</small></span></a>
-<a class="code" href="https://www.yambo-code.eu/"><img src="images/logos/yambo-mark.svg" alt="" width="34" height="34" loading="lazy"><span><b>Yambo / yambopy</b><small>GW, BSE, exciton analysis</small></span></a>
+<a class="code" href="https://www.quantum-espresso.org/"><img src="images/logos/qe.png" alt="" width="34" height="34" loading="lazy"><span><b>Quantum ESPRESSO</b><small>DFT, spin–orbit</small></span></a>
+<a class="code" href="https://www.yambo-code.eu/"><img src="images/logos/yambo-mark.svg" alt="" width="34" height="34" loading="lazy"><span><b>Yambo / yambopy</b><small>GW and BSE</small></span></a>
 <a class="code" href="https://www.vasp.at/"><img src="images/logos/vasp-mark.png" alt="" width="34" height="34" loading="lazy"><span><b>VASP</b><small>DFT, DFT+U</small></span></a>
 </div>
-<p class="small muted">SOC: spin–orbit coupling. Also VASPKIT, BoltzTraP, Python and high-performance computing. Logos belong to their projects.</p>
+<p class="note">SOC: spin–orbit coupling. Also VASPKIT, BoltzTraP and Python.</p>
 
-<h2 id="tmd">Monolayer MoS₂, MoSe₂, WS₂, WSe₂</h2>
-<p>Transition-metal dichalcogenide monolayers (2H phase, a metal layer between two chalcogen layers). I followed how biaxial strain from −1.5 % to +1.5 % changes their bright and momentum-indirect excitons, which valleys (K, Γ, Λ) each exciton comes from, and how fast its energy shifts with strain.</p>
-<dl class="spec"><dt>Structure</dt><dd>Hexagonal monolayer; full ionic relaxation at every strain value. Bulk 2H parents on Materials Project: <a href="https://next-gen.materialsproject.org/materials/mp-2815">MoS₂ <span class="mpid">mp-2815</span></a>, <a href="https://next-gen.materialsproject.org/materials/mp-1634">MoSe₂ <span class="mpid">mp-1634</span></a>, <a href="https://next-gen.materialsproject.org/materials/mp-224">WS₂ <span class="mpid">mp-224</span></a>, <a href="https://next-gen.materialsproject.org/materials/mp-1821">WSe₂ <span class="mpid">mp-1821</span></a></dd><dt>DFT</dt><dd>Quantum ESPRESSO, PBE (GGA). Fully relativistic norm-conserving PseudoDojo pseudopotentials with semicore states (Mo 4s²4p⁶5s¹4d⁵, W 5s²5p⁶6s²5d⁴, S 3s²3p⁴, Se 3d¹⁰4s²4p⁴); spin–orbit coupling through spinor wavefunctions.</dd><dt>Numerics</dt><dd>120 Ry plane-wave cutoff; Γ-centred 42×42×1 k-grid (169 irreducible points); 60 bohr vacuum with 2D Coulomb truncation; Grimme D2 van der Waals correction.</dd><dt>GW</dt><dd>Yambo, G₀W₀ with Godby–Needs plasmon-pole screening (RPA); 500 bands for W and 600 for G; corrections for the top four valence and bottom four conduction bands; converged to better than 10 meV for the A and B excitons.</dd><dt>BSE</dt><dd>Yambo, Tamm–Dancoff approximation; kernel with screened direct and unscreened exchange terms; solved at zero and finite exciton momentum Q, so indirect excitons are included.</dd><dt>Analysis</dt><dd>k-resolved exciton weights give each exciton's valley composition; strain gauge factors compared with PL, ARPES, magneto-optical and EELS data.</dd></dl>
-<div class="codes small-codes"><a class="code" href="https://www.quantum-espresso.org/"><img src="images/logos/qe.png" alt="" width="34" height="34" loading="lazy"><span><b>Quantum ESPRESSO</b><small>DFT</small></span></a><a class="code" href="https://www.yambo-code.eu/"><img src="images/logos/yambo-mark.svg" alt="" width="34" height="34" loading="lazy"><span><b>Yambo / yambopy</b><small>GW and BSE</small></span></a></div>
-<p class="related">Paper: <a href="https://doi.org/10.1103/7qrm-tt1m"><i>Phys. Rev. B</i> (2026, accepted)</a> · <a href="https://arxiv.org/abs/2601.08585">arXiv:2601.08585</a></p>
+<h2 id="tmd">MoS₂ · MoSe₂ · WS₂ · WSe₂</h2>
+<p class="lede">How strain reshapes excitons in four 2D semiconductors.</p>
+<dl class="spec"><dt>Structure</dt><dd>Monolayers, strained from −1.5 % to +1.5 %. <a href="https://next-gen.materialsproject.org/materials/mp-2815">MoS₂ <span class="mpid">mp-2815</span></a> <a href="https://next-gen.materialsproject.org/materials/mp-1634">MoSe₂ <span class="mpid">mp-1634</span></a> <a href="https://next-gen.materialsproject.org/materials/mp-224">WS₂ <span class="mpid">mp-224</span></a> <a href="https://next-gen.materialsproject.org/materials/mp-1821">WSe₂ <span class="mpid">mp-1821</span></a></dd><dt>DFT</dt><dd>Quantum ESPRESSO · PBE · full spin–orbit</dd><dt>GW · BSE</dt><dd>Yambo · G₀W₀ · bright and momentum-dark excitons</dd></dl>
+<details class="more-details"><summary>Full computational details</summary>
+<dl class="spec"><dt>Pseudopotentials</dt><dd>Fully relativistic norm-conserving PseudoDojo, with semicore states</dd><dt>Numerics</dt><dd>120 Ry cutoff · 42×42×1 k-grid · 60 bohr vacuum · 2D Coulomb cutoff · Grimme D2</dd><dt>GW</dt><dd>Godby–Needs plasmon pole · 500 bands for W, 600 for G · converged within 10 meV</dd><dt>BSE</dt><dd>Tamm–Dancoff · zero and finite exciton momentum</dd><dt>Analysis</dt><dd>Valley weights (K, Γ, Λ) · strain gauge factors vs. experiment</dd></dl>
+</details>
+<p class="related"><a href="https://doi.org/10.1103/7qrm-tt1m"><i>Phys. Rev. B</i> (2026)</a> · <a href="https://arxiv.org/abs/2601.08585">arXiv</a></p>
 
 <h2 id="srvo3">SrVO₃</h2>
-<p>A cubic perovskite (Sr at the cube corners, V inside an O₆ octahedron) and a correlated metal that is still transparent to visible light, which makes it a candidate transparent conductor. I studied how strain and transition-metal substitution on the V site change its electronic structure and optical response.</p>
-<dl class="spec"><dt>Structure</dt><dd>Cubic perovskite, space group Pm3̄m. Materials Project: <a href="https://next-gen.materialsproject.org/materials/mp-18717">SrVO₃ <span class="mpid">mp-18717</span></a></dd><dt>Method</dt><dd>DFT and DFT+U.</dd><dt>Studied</dt><dd>Electronic structure and optical properties, and how they change under strain and transition-metal doping.</dd></dl>
-<p class="related">Paper: <a href="https://doi.org/10.1007/s11664-025-11735-8"><i>J. Electron. Mater.</i> 54, 2297 (2025)</a></p>
+<p class="lede">A metal that stays transparent to visible light.</p>
+<dl class="spec"><dt>Structure</dt><dd>Cubic perovskite · <a href="https://next-gen.materialsproject.org/materials/mp-18717">SrVO₃ <span class="mpid">mp-18717</span></a></dd><dt>Method</dt><dd>DFT, DFT+U · strain and transition-metal doping</dd></dl>
+<p class="related"><a href="https://doi.org/10.1007/s11664-025-11735-8"><i>J. Electron. Mater.</i> (2025)</a></p>
 
-<h2 id="graphene">Graphene: boron-doped and with single metal atoms</h2>
-<p>Graphene with boron substituting carbon, alone or anchoring one 3d transition-metal atom (Sc to Zn), as a catalyst for electrochemical CO₂ reduction.</p>
-<dl class="spec"><dt>Structure</dt><dd>Hexagonal graphene sheet with B dopants and single TM atoms. Materials Project: <a href="https://next-gen.materialsproject.org/materials/mp-1040425">graphene <span class="mpid">mp-1040425</span></a></dd><dt>Method</dt><dd>DFT adsorption energies and reaction free energies; Bader charge analysis of the charge transferred to CO₂; calculations with and without water.</dd><dt>Findings</dt><dd>All 3d metals except Ti, Cu and Zn activate CO₂; the OCHO* route is preferred over COOH*, so formic acid is the main product. A second study varies the boron concentration for the eight-step reduction to methane.</dd></dl>
-<p class="related">Papers: <a href="https://doi.org/10.1039/D5CP01427A"><i>PCCP</i> 27, 10660 (2025)</a> · <a href="https://doi.org/10.1007/s10562-026-05350-3"><i>Catal. Lett.</i> 156, 98 (2026)</a></p>
+<h2 id="graphene">Doped graphene</h2>
+<p class="lede">Single-atom catalysts that turn CO₂ into fuels.</p>
+<dl class="spec"><dt>Structure</dt><dd>Boron-doped graphene with one 3d metal atom · <a href="https://next-gen.materialsproject.org/materials/mp-1040425">graphene <span class="mpid">mp-1040425</span></a></dd><dt>Method</dt><dd>DFT · reaction free energies · Bader charges</dd><dt>Result</dt><dd>All 3d metals except Ti, Cu and Zn activate CO₂; the product is formic acid</dd></dl>
+<p class="related"><a href="https://doi.org/10.1039/D5CP01427A"><i>PCCP</i> (2025)</a> · <a href="https://doi.org/10.1007/s10562-026-05350-3"><i>Catal. Lett.</i> (2026)</a></p>
 </div></main>
 <footer><div class="wrap"><span>© 2026 Purushothaman Manivannan</span><span>University of Antwerp · Last updated December 2026</span></div></footer>
 <script src="site.js" defer></script>

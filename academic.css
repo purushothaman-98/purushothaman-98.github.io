@@ -289,3 +289,33 @@ main p.more{font-size:15px;color:var(--muted);text-align:left}
 }
 @media (min-width:1200px){main .wrap>p,main .wrap>.lead-in{max-width:50em}}
 .portrait.photo{display:block;border:0;background:none;object-fit:cover;aspect-ratio:1;height:auto;border-radius:50%;box-shadow:0 2px 12px rgba(16,35,63,.14)}
+/* ---------- Calmer reading: larger type, more air, fewer words ---------- */
+body{font-size:17px;line-height:1.7}
+h1{font-size:42px;margin-bottom:4px}
+h2{font-size:26px;font-weight:400;margin:64px 0 20px}
+h3{font-size:18px;margin-bottom:6px}
+.affil{font-size:17px;margin:4px 0 26px}
+.lede{font-size:19px;line-height:1.55;color:var(--text);margin:0 0 22px;text-align:left!important}
+.path{margin:6px 0 4px}
+.path li{padding-bottom:14px;font-size:17px}
+.path li b{display:inline-block;min-width:88px;color:var(--muted);font-weight:700}
+.linkrow{margin-top:22px}
+.news th,.news td{padding:12px 0}
+.news th{padding-right:18px}
+.news td{text-align:left!important}
+.cv th,.cv td{padding:10px 14px 10px 0}
+.paper{padding:22px 14px}
+.paper+.paper{margin-top:14px}
+.paper .title{font-size:17.5px;margin-bottom:6px}
+.paper .summary{font-size:16.5px;color:var(--muted);text-align:left!important;margin-top:4px}
+.related{font-size:15px;margin-top:8px}
+.note{font-size:14.5px;color:var(--muted);margin-top:10px}
+.short-links a+a::before{content:"·";color:var(--faint);margin:0 10px}
+.spec dt,.spec dd{padding:11px 0}
+.spec dd{text-align:left!important}
+.more-details{margin:4px 0 12px}
+.more-details summary{cursor:pointer;color:var(--link);font-size:15.5px;padding:6px 0}
+.more-details[open] summary{margin-bottom:4px}
+.overview{margin:10px 0 8px}
+@media (min-width:1200px){body{font-size:18px}.lede{font-size:20px}.paper .summary{font-size:17px}}
+@media (max-width:560px){h1{font-size:32px}h2{font-size:23px;margin-top:48px}.lede{font-size:18px}.path li b{min-width:0;margin-right:6px}}
