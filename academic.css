@@ -274,3 +274,17 @@ main p.more{font-size:15px;color:var(--muted);text-align:left}
 .overview{margin:6px 0 14px}.overview img{width:100%;height:auto;display:block;border-radius:12px}
 [data-theme="dark"] .overview img{filter:brightness(.92)}
 @media (max-width:560px){.overview img{max-width:300px;margin:0 auto}}
+/* Large screens: wider column, slightly larger type so lines stay readable */
+@media (min-width:1200px){
+  .wrap{max-width:1080px;padding:0 28px}
+  body{font-size:17px}
+  .about{grid-template-columns:minmax(0,1fr) 260px;gap:48px}
+  .portrait{width:260px}
+  .paper{grid-template-columns:220px minmax(0,1fr);gap:28px}
+  .paper .thumb{width:220px}
+  .paper.topic{grid-template-columns:300px minmax(0,1fr)}
+  .paper.topic .thumb{width:300px}
+  .paper .summary,.spec dt,.spec dd,.theory{font-size:16px}
+  .mat-grid{gap:18px}
+}
+@media (min-width:1200px){main .wrap>p,main .wrap>.lead-in{max-width:50em}}
