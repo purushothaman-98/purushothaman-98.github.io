@@ -288,3 +288,4 @@ main p.more{font-size:15px;color:var(--muted);text-align:left}
   .mat-grid{gap:18px}
 }
 @media (min-width:1200px){main .wrap>p,main .wrap>.lead-in{max-width:50em}}
+.portrait.photo{display:block;border:0;background:none;object-fit:cover;aspect-ratio:1;height:auto;border-radius:50%;box-shadow:0 2px 12px rgba(16,35,63,.14)}

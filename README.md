@@ -43,9 +43,9 @@ New York Fed's EFFR), run:
 
 The India snapshot box (GDP, CPI, repo rate) is edited by hand in `markets.html`.
 
+The portrait is `images/profile.jpg` (640×640, metadata stripped); replace the file to change it.
+
 Still to add:
 
-- `images/profile.jpg`: a portrait. Replace the `<div class="portrait" ...>` on the home page with
-  `<img class="portrait" src="images/profile.jpg" alt="Purushothaman Manivannan">`
 - `cv.pdf`: a CV, then link it from the home page link row and the contact page
 - Education (home page) and office location (contact page)
